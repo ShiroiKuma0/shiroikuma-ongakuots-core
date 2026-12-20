@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="liked">高評価済み</string>
+    <string name="like">高評価</string>
+    <string name="radio">ラジオ</string>
+    <string name="repeat_one">1曲リピート</string>
+    <string name="repeat_all">全曲リピート</string>
+    <string name="repeat_off">リピートオフ</string>
+    <string name="shuffle">シャッフル</string>
+    <string name="home">ホーム</string>
+    <string name="search">検索</string>
+    <string name="library">ライブラリ</string>
+    <string name="available_online">オンラインで利用可能</string>
+    <string name="songs">曲</string>
+    <string name="favorites">お気に入り</string>
+    <string name="playlists">プレイリスト</string>
+    <string name="track">曲</string>
+    <string name="download">ダウンロード</string>
+    <string name="downloaded">ダウンロード済み</string>
+    <string name="view_count">%1$s 回視聴</string>
+    <string name="song">曲</string>
+    <string name="play_all">すべて再生</string>
+    <string name="pinned">固定済み</string>
+    <string name="quick_add">クイック追加</string>
+    <string name="quick_add_done">%1$s に追加しました</string>
+    <string name="quick_add_not_set">白い熊 音楽乙 の「設定 › Android Auto」でクイック追加のプレイリストを選んでください</string>
+    <string name="quick_add_failed">この曲を追加できませんでした</string>
+    <string name="nothing_playing">再生中の曲はありません</string>
+    <plurals name="n_song">
+        <item quantity="other">%d曲</item>
+    </plurals>
+</resources>
