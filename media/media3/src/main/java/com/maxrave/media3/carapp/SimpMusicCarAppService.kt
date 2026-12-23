@@ -43,6 +43,8 @@ internal class SimpMusicCarAppService : CarAppService() {
             HostValidator
                 .Builder(applicationContext)
                 .addAllowedHosts(androidx.car.app.R.array.hosts_allowlist_sample)
+                // 白い熊 音楽乙: also accept 白い熊 車 as a car host (its release signing certificate).
+                .addAllowedHost("shiroikuma.kuruma", "210cd0c4622b038396dc3b3cb389a3cccd17bcf3c89d8d119da90bb888b5394f") // 白い熊 車
                 .build()
         }
 
