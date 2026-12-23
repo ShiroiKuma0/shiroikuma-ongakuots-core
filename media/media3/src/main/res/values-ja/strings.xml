@@ -26,6 +26,11 @@
     <string name="quick_add_not_set">白い熊 音楽乙 の「設定 › Android Auto」でクイック追加のプレイリストを選んでください</string>
     <string name="quick_add_failed">この曲を追加できませんでした</string>
     <string name="nothing_playing">再生中の曲はありません</string>
+    <string name="car_queue">キュー</string>
+    <string name="car_queue_empty">キューは空です</string>
+    <string name="car_search_hint">曲を検索</string>
+    <string name="car_no_results">何も見つかりませんでした</string>
+    <string name="car_nothing_to_show">表示する項目はありません</string>
     <plurals name="n_song">
         <item quantity="other">%d曲</item>
     </plurals>
