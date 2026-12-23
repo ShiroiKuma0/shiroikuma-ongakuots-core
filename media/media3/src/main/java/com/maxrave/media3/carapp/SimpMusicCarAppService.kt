@@ -64,6 +64,8 @@ internal class SimpMusicCarAppService : CarAppService() {
                 .addAllowedHosts(androidx.car.app.R.array.hosts_allowlist_sample)
                 // AARE's official release signing certificate (https://github.com/prototux/AARE#install).
                 .addAllowedHost("net.prototux.aare", "63ef0de1db2c09bb7fb25ce7ea4adc3538af423b885278b59df2889c7f18286f")
+                // 白い熊 音楽乙: also accept 白い熊 車 as a car host (its release signing certificate).
+                .addAllowedHost("shiroikuma.kuruma", "210cd0c4622b038396dc3b3cb389a3cccd17bcf3c89d8d119da90bb888b5394f") // 白い熊 車
                 .build()
         }
 
