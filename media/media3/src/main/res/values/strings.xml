@@ -27,6 +27,12 @@
     <string name="quick_add_not_set">Pick a Quick-add playlist in 白い熊 音楽乙, Settings, Android Auto</string>
     <string name="quick_add_failed">Couldn\'t add this song</string>
     <string name="nothing_playing">Nothing is playing</string>
+    <!-- shiroikuma fork: the car screens' own texts, formerly English literals -->
+    <string name="car_queue">Queue</string>
+    <string name="car_queue_empty">Queue is empty</string>
+    <string name="car_search_hint">Search songs</string>
+    <string name="car_no_results">No results</string>
+    <string name="car_nothing_to_show">Nothing to show</string>
     <plurals name="n_song">
         <item quantity="one">%d song</item>
         <item quantity="other">%d songs</item>
